@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import PageHeader from '../../../layout/PageHeader';
 import Card from '../../../components/ui/Card';
-import Button from '../../../components/ui/Button';
 import ClientForm from '../components/ClientForm';
 
 const API_BASE = 'http://localhost/invoice-billing-portal/backend/routes/api.php';

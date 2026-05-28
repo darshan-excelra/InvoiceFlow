@@ -1,0 +1,49 @@
+# Query: !=
+# ContextLines: 1
+
+14 results - 5 files
+
+backend\controllers\InvoiceController.php:
+  157          $invoice_date    = trim($data['invoice_date'] ?? '');
+  158:         $due_date        = isset($data['due_date']) && $data['due_date'] !== '' ? trim($data['due_date']) : null;
+  159          $status          = trim($data['status'] ?? 'draft');
+
+  171  
+  172:         if ($due_date !== null && !$this->isValidDate($due_date)) {
+  173              $this->sendResponse(false, "Invalid due date format. Use Y-m-d", null, 422);
+
+  294          $invoice_date    = trim($data['invoice_date'] ?? '');
+  295:         $due_date        = isset($data['due_date']) && $data['due_date'] !== '' ? trim($data['due_date']) : null;
+  296          $status          = trim($data['status'] ?? 'draft');
+
+  308  
+  309:         if ($due_date !== null && !$this->isValidDate($due_date)) {
+  310              $this->sendResponse(false, "Invalid due date format. Use Y-m-d", null, 422);
+
+backend\middleware\AuthMiddleware.php:
+  4      public static function startSession() {
+  5:         if (session_status() !== PHP_SESSION_ACTIVE) {
+  6              session_set_cookie_params([
+
+frontend\src\features\auth\pages\LoginPage.jsx:
+  84  
+  85:     if (registerForm.password !== registerForm.confirmPassword) {
+  86        setError('Passwords do not match.');
+
+frontend\src\features\invoices\pages\InvoiceFormPage.jsx:
+  124        if (prev.length === 1) return prev;
+  125:       return prev.filter((_, i) => i !== index);
+  126      });
+
+  198        }))
+  199:       .filter((item) => item.item_name !== '');
+  200  
+
+frontend\src\features\invoices\pages\InvoicePrintPage.jsx:
+  14    let str = '';
+  15:   str += (n[1] !== 0) ? (a[Number(n[1])] || b[n[1][0]] + ' ' + a[n[1][1]]) + 'Crore ' : '';
+  16:   str += (n[2] !== 0) ? (a[Number(n[2])] || b[n[2][0]] + ' ' + a[n[2][1]]) + 'Lakh ' : '';
+  17:   str += (n[3] !== 0) ? (a[Number(n[3])] || b[n[3][0]] + ' ' + a[n[3][1]]) + 'Thousand ' : '';
+  18:   str += (n[4] !== 0) ? (a[Number(n[4])] || b[n[4][0]] + ' ' + a[n[4][1]]) + 'Hundred ' : '';
+  19:   str += (n[5] !== 0) ? ((str !== '') ? 'and ' : '') + (a[Number(n[5])] || b[n[5][0]] + ' ' + a[n[5][1]]) + 'Only' : 'Only';
+  20    return str.trim();
