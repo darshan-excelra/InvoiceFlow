@@ -142,8 +142,8 @@ Every endpoint was tested for:
 
 This project represents the pinnacle of modern, AI-assisted software engineering, blending human vision with cutting-edge artificial intelligence.
 
-*   **[Jayanth SD](https://github.com/JayanthSD2003) (Lead Architect & Visionary)**:
-    Envisioned the core concept of a unified billing portal that scales from freelancers to small businesses. Jayanth directed the high-fidelity UI/UX design, defined the multi-business isolation logic, and oversaw the end-to-end integration of Indian tax compliance laws to ensure the product solves real-world problems for Indian entrepreneurs.
+*   **[Darshan R](https://github.com/darshan-excelra) (Lead Architect & Visionary)**:
+    Envisioned the core concept of a unified billing portal that scales from freelancers to small businesses. Darshan directed the high-fidelity UI/UX design, defined the multi-business isolation logic, and oversaw the end-to-end integration of Indian tax compliance laws to ensure the product solves real-world problems for Indian entrepreneurs.
 
 
 ### **Supporting Tools and Software**
