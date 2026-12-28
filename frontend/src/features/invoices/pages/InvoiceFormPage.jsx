@@ -536,11 +536,11 @@ function InvoiceFormPage() {
                   )}
 
                   {/* Amount */}
-                  <div className="md:col-span-1">
+                  <div className="md:col-span-2">
                     <label className="mb-1.5 block text-sm font-medium text-slate-700 dark:text-slate-200">
                       Amount
                     </label>
-                    <div className="flex h-[42px] items-center rounded-xl border border-slate-200 bg-slate-50 px-3 text-sm font-medium text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
+                    <div className="flex h-[42px] items-center justify-end rounded-xl border border-slate-200 bg-slate-50 dark:bg-slate-800 dark:border-slate-700 dark:text-white px-3 min-w-[120px]">
                       {formatCurrency(computedItems[index]?.lineTotal || 0)}
                     </div>
                   </div>

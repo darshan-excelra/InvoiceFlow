@@ -1,0 +1,22 @@
+# Query: <div className="md:col-span-1">
+# ContextLines: 1
+
+4 results - 2 files
+
+frontend\src\features\invoices\pages\InvoiceFormPage.jsx:
+  519                    {activeProfile?.is_gst_registered && (
+  520:                     <div className="md:col-span-1">
+  521                        <label className="mb-1.5 block text-sm font-medium text-slate-700 dark:text-slate-200">
+
+  538                    {/* Amount */}
+  539:                   <div className="md:col-span-2">
+  540                      <label className="mb-1.5 block text-sm font-medium text-slate-700 dark:text-slate-200">
+
+frontend\src\features\settings\pages\SettingsPage.jsx:
+  176                    <div className="grid gap-5 md:grid-cols-2">
+  177:                     <div className="md:col-span-1">
+  178                        <label className="mb-2 block text-sm font-medium text-slate-700 dark:text-slate-300">
+
+  188  
+  189:                     <div className="md:col-span-1">
+  190                        <label className="mb-2 block text-sm font-medium text-slate-700 dark:text-slate-300">
