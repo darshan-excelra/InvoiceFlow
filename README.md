@@ -47,37 +47,47 @@
 
 ## 🛠️ Tech Stack & Architecture
 
-### **Frontend: Modern UI/UX Layer**
-*   **React 19**: Leveraging the latest React features for efficient component rendering and state management.
-*   **Tailwind CSS**: Custom, utility-first styling used to create a premium, glassmorphic design system that supports both Light and Dark modes.
-*   **React Router 7**: Managing complex client-side routing, including protected routes and role-based access.
-*   **Lucide Icons**: Providing a consistent and sleek iconography throughout the application.
+### Frontend
+- **React.js (React 18):** Component-based frontend development.
+- **Tailwind CSS:** Responsive UI styling and layout.
+- **React Router DOM (v6):** Client-side navigation and protected routes.
+- **Axios:** Communication between frontend and backend APIs.
+- **React Context API:** Shared application state and authentication context.
 
-### **Backend: Robust API Layer**
-*   **Vanilla PHP (OOP)**: A clean, object-oriented approach using PHP to handle API requests, business logic, and session-based authentication.
-*   **PDO (PHP Data Objects)**: Ensures secure, prepared SQL statements to prevent SQL injection and provide a reliable database interface.
-*   **Session Management**: Secure user sessions to isolate data between different business profiles.
+### Backend
+- **PHP 8.x:** Backend API development and business logic.
+- **PHP Data Objects (PDO):** Database connectivity and prepared SQL statements.
+- **PHP Sessions:** User authentication and session management.
 
-### **Database: Relational Data Model**
-*   **MySQL**: Optimized relational database structure designed to handle multi-tenant data isolation and complex invoicing relationships.
+### Database
+- **MySQL:** Relational database for users, clients, invoices, invoice items, and payments.
+
+### Development Tools
+- Visual Studio Code
+- XAMPP
+- Git and GitHub
+- Thunder Client (API testing)
 
 ---
 
 ## 🚀 API Testing & Validation
 
-During development, the backend was rigorously validated using **Thunder Client**. The testing suite covered the full CRUD lifecycle of the billing system:
+During development, backend API endpoints were tested using Thunder Client.
 
-*   **`GET` (Data Retrieval)**: Fetching dynamic dashboards, workspace-specific client lists, and detailed invoice data for printing.
-*   **`POST` (Resource Creation)**: Creating new invoices with multiple line items, adding new clients to the directory, and processing user registration/login.
-*   **`PUT / PATCH` (Record Updates)**: Updating existing client profiles, modifying invoice details, and updating payment statuses.
-*   **`DELETE` (Record Removal)**: Safely removing draft invoices, deleting client records, and purging erroneous payment entries.
-*   **`FETCH` (Workspace Synchronization)**: Leveraging unified fetch requests to instantly switch application context when a user changes their active business profile.
+Testing covered:
 
-Every endpoint was tested for:
-*   **Authentication & Authorization**: Ensuring only logged-in users can access their own data.
-*   **Data Isolation**: Verifying that a user in "Business Profile A" cannot see or modify data in "Business Profile B".
-*   **Payload Accuracy**: Validating that tax calculations, subtotal summations, and "Number to Words" logic are 100% accurate before reaching the frontend.
+- **GET:** Retrieving client, invoice, payment, and dashboard information.
+- **POST:** User authentication, client creation, invoice creation, and payment operations.
+- **PUT/PATCH:** Updating existing records, where supported by the API.
+- **DELETE:** Removing records, where supported by the API.
 
+Testing focused on:
+
+- Authentication and session validation.
+- Database operations and CRUD functionality.
+- Invoice calculations and payment updates.
+- Frontend and backend API communication.
+- Error handling and response validation.
 ---
 
 ## ⚙️ Installation & Comprehensive Setup
@@ -138,43 +148,31 @@ Every endpoint was tested for:
 
 ---
 
-## 🛠️ Built By
+#### 🛠️ Built By
 
-This project represents the pinnacle of modern, AI-assisted software engineering, blending human vision with cutting-edge artificial intelligence.
+**Darshan R** – Full-Stack Developer
 
-*   **[Darshan R](https://github.com/darshan-excelra) (Lead Architect & Visionary)**:
-    Envisioned the core concept of a unified billing portal that scales from freelancers to small businesses. Darshan directed the high-fidelity UI/UX design, defined the multi-business isolation logic, and oversaw the end-to-end integration of Indian tax compliance laws to ensure the product solves real-world problems for Indian entrepreneurs.
+InvoiceFlow was developed as a practical full-stack web development project to simplify invoice billing and business management.
 
+The project involved designing and developing a responsive React frontend, building PHP backend APIs, integrating a MySQL database, implementing user authentication, and developing invoice, client, and payment management functionality.
 
-### **Supporting Tools and Software**
+### Supporting Development Tools
 
-*   **Visual Studio Code (Mission Control)**:
-    The backbone of the development workflow. VS Code provided the environment for rapid prototyping, real-time debugging, and code orchestration, enabling the seamless transition between the React frontend and PHP backend.
+- **Visual Studio Code:** Code development and debugging.
+- **XAMPP:** Local PHP and MySQL development environment.
+- **Thunder Client:** Backend API testing and validation.
+- **Git & GitHub:** Source code management and version control.
+- **AI Development Tools:** Used for development assistance and technical research, where applicable.
 
-*   **Thunder Client (API Testing Framework)**:
-    Essential for the backend validation phase. Thunder Client was used within VS Code to rigorously test every API endpoint, ensuring that the PHP controllers handled session authentication, data isolation, and tax calculations with 100% accuracy before the frontend was even connected.
+### Software Engineering Concepts
 
-*   **Perplexity AI (Compliance & Research Specialist)**:
-    Served as the critical knowledge engine for the project. Perplexity provided deep research and up-to-date information on Indian GST regulations, HSN/SAC code requirements for freelancers, and mandatory invoicing standards. This allowed the team to build a product that is not just functional, but legally compliant for the 2026 tax landscape.
-
-*   **Antigravity by Google DeepMind (Expert Pair Programmer)**:
-    Acted as the primary coding intelligence throughout the development lifecycle. Antigravity was responsible for generating complex React state management systems, building robust PHP PDO models, implementing the "Numbers to Words" Indian numbering utility, and optimizing the application for professional A4 printing. It ensured that every line of code was performant, secure, and followed modern best practices.
-
-
-
----
-
-## 🛠️ Software Engineering Practices
-
-This project was developed following industry-standard methodologies to ensure scalability, security, and maintainability:
-
-*   **AI-Augmented Development (AI-AD)**: Pioneering an AI-first workflow using **Antigravity** for pair programming and **Perplexity AI** for deep domain research.
-*   **Agile & Iterative Methodology**: Development was broken down into logical sprints, ensuring a functional product at every stage.
-*   **Separation of Concerns (SoC)**: A clean architectural split between the **React Frontend** and **PHP/PDO Backend** to ensure modularity.
-*   **API-First Validation**: Every backend endpoint was rigorously tested with **Thunder Client** for security and logic accuracy before frontend integration.
-*   **Domain-Driven Design (DDD)**: The system was architected specifically around the nuances of **Indian Tax Compliance**, ensuring it solves real-world local accounting problems.
-*   **Version Control Excellence**: A disciplined **Git Workflow** was maintained throughout the project to ensure a clean commit history and seamless collaboration.
-
+- Frontend and backend separation.
+- REST API integration.
+- Relational database design.
+- Authentication and session management.
+- CRUD operations.
+- Responsive web design.
+- Git version control.
 ---
 
 ## 📜 License
